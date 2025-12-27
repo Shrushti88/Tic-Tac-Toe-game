@@ -1,0 +1,5 @@
+{
+  "name": "Pro Tic-Tac-Toe",
+  "description": "A polished, responsive Tic-Tac-Toe game featuring single-player AI mode, two-player local mode, and intelligent move logic.",
+  "requestFramePermissions": []
+}
